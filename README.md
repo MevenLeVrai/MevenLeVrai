@@ -4,7 +4,7 @@
 
 **Étudiant en Bachelor Systèmes, Réseaux, Cloud & Cybersécurité**
 
-Sup de Vinci Nantes · *En recherche d'alternance septembre 2026 · Paris / Nantes*
+Sup de Vinci Nantes 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/meven-desbois/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mevendesbois.com-lightgrey?logo=vercel)](https://mevendesbois.com)
@@ -17,10 +17,10 @@ Sup de Vinci Nantes · *En recherche d'alternance septembre 2026 · Paris / Nant
 
 ## 🙋 À propos de moi
 
-- 🎓 B2 à **Sup de Vinci Nantes** — Bachelor SRC (Systèmes, Réseaux, Cloud & Cybersécurité)
-- 🔐 Passionné par la **cybersécurité**, les **CTF**, la **gestion d'incidents** et le **DevOps**
+- 💻 DevSecOps chez Bouygues Télécoms
+- 🎓 B3 à **Sup de Vinci Nantes** — Bachelor SRC (Systèmes, Réseaux, Cloud & Cybersécurité)
+- 🔐 Passionné par la **cybersécurité**, les **CTF**, la **gestion d'incidents** et surtout le **DevOps**
 - 🌐 Je construis des labs, script des outils, et documente mes challenges sur mon blog
-- 🔍 En recherche d'**alternance** dès septembre 2026 (Paris ou Nantes)
 
 ---
 
@@ -75,25 +75,3 @@ Sup de Vinci Nantes · *En recherche d'alternance septembre 2026 · Paris / Nant
 *Ouvert à toute opportunité d'alternance en Cybersécurité, Sys/Réseaux ou DevOps dès septembre 2026 🚀*
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
