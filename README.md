@@ -20,6 +20,7 @@ Sup de Vinci Nantes
 - 💻 DevSecOps chez **Bouygues Télécom** — Kubernetes on-prem & cloud (GCP), sécurisation de la chaîne CI/CD
 - 🎓 B3 à **Sup de Vinci Nantes** — Bachelor SRC (Systèmes, Réseaux, Cloud & Cybersécurité)
 - 🔐 Passionné par la **cybersécurité**, les **CTF**, la **gestion d'incidents** et surtout le **DevOps**
+- 🐧 **Omarchy user** (Arch Linux + Hyprland)
 - 🌐 Je construis des labs, script des outils, et documente mes challenges sur mon blog
 
 ---
@@ -41,6 +42,7 @@ Sup de Vinci Nantes
 ![Ansible](https://img.shields.io/badge/Ansible_/_AWX-EE0000?logo=ansible&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Omarchy](https://img.shields.io/badge/Omarchy_user-1E1E2E?logo=archlinux&logoColor=white)
 ![PfSense](https://img.shields.io/badge/PfSense-212121?logo=pfsense&logoColor=white)
 ![HPE OneView](https://img.shields.io/badge/HPE_OneView-01A982?logo=hp&logoColor=white)
 
